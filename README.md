@@ -1553,11 +1553,11 @@ Special thanks to ***Robert Clarisó*** for his invaluable help and perseverance
 
 ## Publications
 
-[![01 - A Tool for Debugging Unsatisfiable Integrity Constraints in UML/OCL Class Diagrams](img/paper01.svg)](https://link.springer.com/chapter/10.1007/978-3-031-07475-2_18)
+[![01 - A Tool for Debugging Unsatisfiable Integrity Constraints in UML/OCL Class Diagrams](imgREADME/paper01.svg)](https://link.springer.com/chapter/10.1007/978-3-031-07475-2_18)
 
-[![02 - Interactive Repair of Inconsistencies in Conceptual Models](img/paper02.svg)](https://link.springer.com/chapter/10.1007/978-3-032-08623-5_1)
+[![02 - Interactive Repair of Inconsistencies in Conceptual Models](imgREADME/paper02.svg)](https://link.springer.com/chapter/10.1007/978-3-032-08623-5_1)
 
-[![03 - On the Use of LLMs to Diagnose and Repair UML/OCL Models](img/paper03.svg)](https://dl.acm.org/doi/10.1145/3837062.3839054)
+[![03 - On the Use of LLMs to Diagnose and Repair UML/OCL Models](imgREADME/paper03.svg)](https://dl.acm.org/doi/10.1145/3837062.3839054)
 
 [(Up)](#Table-of-Contents)
    
