@@ -1517,18 +1517,40 @@ Special thanks to ***Robert Clarisó*** for his invaluable help and perseverance
 
 # CITATION
 
-<table>
-<tr><td>
+<table> <tr><td>
 
-**01 - A Tool for Debugging Unsatisfiable Integrity Constraints in UML/OCL Class Diagrams**
+01 - A Tool for Debugging Unsatisfiable Integrity Constraints in UML/OCL Class Diagrams
 
 Juan Antonio Gómez-Gutiérrez, Robert Clarisó, Jordi Cabot.
-In Proc. 27th International Working Conference on Exploring Modeling Methods for Systems Analysis and Development (EMMSAD 2022). Lecture Notes in Business Information Processing, vol. 450, pp. 267–275. Springer.
 
-DOI: [10.1007/978-3-031-07475-2_18](https://doi.org/10.1007/978-3-031-07475-2_18)
+In Proc. 27th International Working Conference on Evaluation and Modeling Methods for Systems Analysis and Development (EMMSAD 2022). Lecture Notes in Business Information Processing, vol. 450, pp. 267–275. Springer, 2022.
 
-</td></tr>
-</table>
+Paper: https://link.springer.com/chapter/10.1007/978-3-031-07475-2_18
+DOI: 10.1007/978-3-031-07475-2_18
+
+</td></tr> </table> <table> <tr><td>
+
+02 - Interactive Repair of Inconsistencies in Conceptual Models
+
+Juan Antonio Gómez-Gutiérrez, Robert Clarisó.
+
+In Proc. 44th International Conference on Conceptual Modeling (ER 2025). Lecture Notes in Computer Science, vol. 16189, pp. 3–23. Springer, 2025.
+
+Paper: https://link.springer.com/chapter/10.1007/978-3-032-08623-5_1
+DOI: 10.1007/978-3-032-08623-5_1
+
+</td></tr> </table> <table> <tr><td>
+
+03 - On the Use of LLMs to Diagnose and Repair UML/OCL Models
+
+Juan Antonio Gómez-Gutiérrez, Robert Clarisó.
+
+In Proc. ACM/IEEE 29th International Conference on Model Driven Engineering Languages and Systems: Companion (MODELS Companion 2026), MoDeVVa 2026 Workshop, Málaga, Spain, pp. 823–828. ACM, New York, NY, USA, 2026.
+
+Paper: https://dl.acm.org/doi/10.1145/3837062.3839054
+DOI: 10.1145/3837062.3839054
+
+</td></tr> </table>
 
 
 Juan Antonio Gómez-Gutiérrez, Robert Clarisó, Jordi Cabot.
