@@ -1517,6 +1517,20 @@ Special thanks to ***Robert Clarisó*** for his invaluable help and perseverance
 
 # CITATION
 
+<table>
+<tr><td>
+
+**01 - A Tool for Debugging Unsatisfiable Integrity Constraints in UML/OCL Class Diagrams**
+
+Juan Antonio Gómez-Gutiérrez, Robert Clarisó, Jordi Cabot.
+In Proc. 27th International Working Conference on Exploring Modeling Methods for Systems Analysis and Development (EMMSAD 2022). Lecture Notes in Business Information Processing, vol. 450, pp. 267–275. Springer.
+
+DOI: [10.1007/978-3-031-07475-2_18](https://doi.org/10.1007/978-3-031-07475-2_18)
+
+</td></tr>
+</table>
+
+
 Juan Antonio Gómez-Gutiérrez, Robert Clarisó, Jordi Cabot.
 
 **A Tool for Debugging Unsatisfiable Integrity Constraints in UML/OCL Class Diagrams.**
