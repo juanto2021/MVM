@@ -1054,9 +1054,21 @@ public abstract class KodkodModelValidator {
 						"Information",
 						JOptionPane.ERROR_MESSAGE);
 				// Restablecer estado iconos de Calculo
+//				MainWindow.instance().enableAction("ValidationMVMG", true);
+//				MainWindow.instance().enableAction("ValidationMVMB", true);
+//				MainWindow.instance().enableAction("StopCalcCmb", false);
+//				MainWindow.instance().setCursor(Cursor.getDefaultCursor());
+//				MainWindow.instance().statusBar().showMessage("");
+				
+				
+				MainWindow.instance().setCursor(Cursor.getDefaultCursor());
+				MainWindow.instance().statusBar().showMessage("");
 				MainWindow.instance().enableAction("ValidationMVMG", true);
 				MainWindow.instance().enableAction("ValidationMVMB", true);
 				MainWindow.instance().enableAction("StopCalcCmb", false);
+				calON=false;
+				
+				
 			}else {
 				if (tipoSearchMSS == "G") {
 					analysis_OCL(model, mModel,invClassSatisfiables, invClassUnSatisfiables,invClassOthers,
